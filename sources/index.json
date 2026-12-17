@@ -1,0 +1,422 @@
+[
+  {
+    "key": "jianpian",
+    "type": 3,
+    "name": "荐片",
+    "filename": "荐片.js",
+    "revision": "351af673b5e8784a"
+  },
+  {
+    "key": "jinpai",
+    "type": 3,
+    "name": "金牌",
+    "filename": "金牌.js",
+    "revision": "a4536d52853bd27e"
+  },
+  {
+    "key": "dbku",
+    "type": 3,
+    "name": "独播库",
+    "filename": "独播库.js",
+    "revision": "895949402344a721"
+  },
+  {
+    "key": "girigiri",
+    "type": 3,
+    "name": "爱动漫",
+    "filename": "爱动漫.js",
+    "revision": "4ccf7431252dc650"
+  },
+  {
+    "key": "xifannext",
+    "type": 3,
+    "name": "稀饭",
+    "filename": "稀饭.js",
+    "revision": "94c59b4b42372efd"
+  },
+  {
+    "key": "hanxiaoquan",
+    "type": 3,
+    "name": "韩小圈",
+    "filename": "韩小圈.js",
+    "revision": "bf2cf6b5007b3a75"
+  },
+  {
+    "key": "xingya",
+    "type": 3,
+    "name": "星芽",
+    "filename": "星芽.js",
+    "revision": "8da8af37366363eb"
+  },
+  {
+    "key": "juxiafan",
+    "type": 3,
+    "name": "剧下饭",
+    "filename": "剧下饭.js",
+    "revision": "4c628e164cb559ca"
+  },
+  {
+    "key": "dmbus",
+    "type": 3,
+    "name": "动漫巴士",
+    "filename": "动漫巴士.js",
+    "revision": "ff91047b48ba4a1b"
+  },
+  {
+    "key": "dmghg",
+    "type": 3,
+    "name": "动漫共和国",
+    "filename": "动漫共和国.js",
+    "revision": "89fc5f0a7878a14e"
+  },
+  {
+    "key": "anich",
+    "type": 3,
+    "name": "AniCh",
+    "filename": "AniCh.js",
+    "revision": "887431e60f3b1b2b"
+  },
+  {
+    "key": "yingtan",
+    "type": 3,
+    "name": "影探",
+    "filename": "影探.js",
+    "revision": "db0cc636dc9ffd40"
+  },
+  {
+    "key": "akianime",
+    "type": 3,
+    "name": "AkiAnime",
+    "filename": "AkiAnime.js",
+    "revision": "2cc8ece8e98445f9"
+  },
+  {
+    "key": "jiong",
+    "type": 3,
+    "name": "囧次元",
+    "filename": "囧次元.js",
+    "revision": "2e133dc335c6b331"
+  },
+  {
+    "key": "zhuiju",
+    "type": 3,
+    "name": "追剧",
+    "filename": "追剧.js",
+    "revision": "c6751afad77de933"
+  },
+  {
+    "key": "dashixiong",
+    "type": 3,
+    "name": "大师兄",
+    "filename": "大师兄.js",
+    "revision": "ddb7dba7ca7d7f4b"
+  },
+  {
+    "key": "mengtaiqi",
+    "type": 3,
+    "name": "蒙太奇",
+    "filename": "蒙太奇.js",
+    "revision": "0e29ee13a60f2dbd"
+  },
+  {
+    "key": "fenzhu",
+    "type": 3,
+    "name": "粉猪",
+    "filename": "粉猪.js",
+    "revision": "900a271a829a9d76"
+  },
+  {
+    "key": "mino",
+    "type": 3,
+    "name": "MiNO",
+    "filename": "MiNO.js",
+    "revision": "1ed55a2070083e28"
+  },
+  {
+    "key": "ciyuancheng",
+    "type": 3,
+    "name": "次元城",
+    "filename": "次元城.js",
+    "revision": "e00d43e75420b0b8"
+  },
+  {
+    "key": "xiaopingguo",
+    "type": 3,
+    "name": "苹果",
+    "filename": "苹果.js",
+    "revision": "4f4e80d88eed3ae1"
+  },
+  {
+    "key": "gulu",
+    "type": 3,
+    "name": "咕噜",
+    "filename": "咕噜.js",
+    "revision": "a5f843370eed4507"
+  },
+  {
+    "key": "muou",
+    "type": 3,
+    "name": "木偶",
+    "filename": "木偶.js",
+    "revision": "40085a9b5a34c996"
+  },
+  {
+    "key": "shandian",
+    "type": 3,
+    "name": "闪电",
+    "filename": "闪电.js",
+    "revision": "b8ca9f7af73f6538"
+  },
+  {
+    "key": "labi",
+    "type": 3,
+    "name": "蜡笔",
+    "filename": "蜡笔.js",
+    "revision": "4e46fd291bf1033e"
+  },
+  {
+    "key": "duoduo",
+    "type": 3,
+    "name": "多多",
+    "filename": "多多.js",
+    "revision": "1c89346bcc41d394"
+  },
+  {
+    "key": "ouge",
+    "type": 3,
+    "name": "欧歌",
+    "filename": "欧歌.js",
+    "revision": "f9c12d6d18cf049f"
+  },
+  {
+    "key": "huban",
+    "type": 3,
+    "name": "虎斑",
+    "filename": "虎斑.js",
+    "revision": "2e28e858342d3079"
+  },
+  {
+    "key": "xiaoban",
+    "type": 3,
+    "name": "小斑",
+    "filename": "小斑.js",
+    "revision": "38a2c9915ce62f47"
+  },
+  {
+    "key": "huajuan",
+    "type": 3,
+    "name": "花卷",
+    "filename": "花卷.js",
+    "revision": "c8bc9fc4d860a7ed"
+  },
+  {
+    "key": "wanou",
+    "type": 3,
+    "name": "玩偶",
+    "filename": "玩偶.js",
+    "revision": "6b174e8711bb4bd9"
+  },
+  {
+    "key": "4kzn",
+    "type": 3,
+    "name": "指南",
+    "filename": "指南.js",
+    "revision": "d154f9b3367d0298"
+  },
+  {
+    "key": "rrdyw",
+    "type": 3,
+    "name": "人人",
+    "filename": "人人.js",
+    "revision": "c71f366c6fee24e3"
+  },
+  {
+    "key": "woniu",
+    "type": 3,
+    "name": "蜗牛",
+    "filename": "蜗牛.js",
+    "revision": "17aee666f5e1fc85"
+  },
+  {
+    "key": "libvio",
+    "type": 3,
+    "name": "立播",
+    "filename": "立播.js",
+    "revision": "cc5ce3a4c7719b59"
+  },
+  {
+    "key": "guanying",
+    "type": 3,
+    "name": "观影",
+    "filename": "观影.js",
+    "revision": "08c770d6c9df7b00"
+  },
+  {
+    "key": "jjsou",
+    "type": 3,
+    "name": "JJ搜",
+    "filename": "JJ搜.js",
+    "revision": "4d6579ce6ec9d879"
+  },
+  {
+    "key": "tgchannel",
+    "type": 3,
+    "name": "TG搜",
+    "filename": "TG搜.js",
+    "revision": "73e6d2bd9e481071"
+  },
+  {
+    "key": "tgsou",
+    "type": 3,
+    "name": "TG搜²",
+    "filename": "TG搜².js",
+    "revision": "84b1be8147ee842d"
+  },
+  {
+    "key": "pomo",
+    "type": 3,
+    "name": "Pomo",
+    "filename": "Pomo.js",
+    "revision": "dc60a1784a646fd9"
+  },
+  {
+    "key": "jutoushe",
+    "type": 3,
+    "name": "剧透社",
+    "filename": "剧透社.js",
+    "revision": "965b21e74748fb31"
+  },
+  {
+    "key": "quanpansou",
+    "type": 3,
+    "name": "全盘搜",
+    "filename": "全盘搜.js",
+    "revision": "dd2b3dfab0f0744d"
+  },
+  {
+    "key": "pansou",
+    "type": 3,
+    "name": "PanSou",
+    "filename": "PanSou.js",
+    "revision": "731189660c6f3b58"
+  },
+  {
+    "key": "123ypzysq",
+    "type": 3,
+    "name": "123社区",
+    "filename": "123社区.js",
+    "revision": "a92392bbac797368"
+  },
+  {
+    "key": "miniyingshi",
+    "type": 3,
+    "name": "迷你影视",
+    "filename": "迷你影视.js",
+    "revision": "4ba36691f3eba12f"
+  },
+  {
+    "key": "cloudseekr",
+    "type": 3,
+    "name": "CLOUDSEEK",
+    "filename": "CLOUDSEEK.js",
+    "revision": "c3af2f0f07dce8db"
+  },
+  {
+    "key": "fenxiang",
+    "type": 3,
+    "name": "分享",
+    "filename": "分享.js",
+    "revision": "f99657430990c84c"
+  },
+  {
+    "key": "doubi",
+    "type": 3,
+    "name": "豆哔",
+    "filename": "豆哔.js",
+    "revision": "ab1c8c21e3eec623"
+  },
+  {
+    "key": "guazi",
+    "type": 3,
+    "name": "瓜子",
+    "filename": "瓜子.js",
+    "revision": "e031be66839e3f5b"
+  },
+  {
+    "key": "juzhi",
+    "type": 3,
+    "name": "橘汁",
+    "filename": "橘汁.js",
+    "revision": "d0c01dd8bfb88037"
+  },
+  {
+    "key": "czzy",
+    "type": 3,
+    "name": "厂长",
+    "filename": "厂长.js",
+    "revision": "aeeca38ed1efac59"
+  },
+  {
+    "key": "hongguo",
+    "type": 3,
+    "name": "红果",
+    "filename": "红果.js",
+    "revision": "741a9f0f5c4961e6"
+  },
+  {
+    "key": "hanju",
+    "type": 3,
+    "name": "韩剧",
+    "filename": "韩剧.js",
+    "revision": "fc8b1500486ff488"
+  },
+  {
+    "key": "tgfilebot",
+    "type": 3,
+    "name": "TGFileBot",
+    "filename": "TGFileBot.js",
+    "revision": "f7fb42abf4e80644"
+  },
+  {
+    "key": "tgvideo",
+    "type": 3,
+    "name": "TG视频",
+    "filename": "TG视频.js",
+    "revision": "356d9906348aef71"
+  },
+  {
+    "key": "kafei",
+    "type": 3,
+    "name": "咖啡",
+    "filename": "咖啡.js",
+    "revision": "02dfa252a7e81f0c"
+  },
+  {
+    "key": "douban",
+    "type": 3,
+    "name": "豆瓣",
+    "filename": "豆瓣.js",
+    "revision": "cf79a46abe0bb0ee"
+  },
+  {
+    "key": "live2vod",
+    "type": 3,
+    "name": "直播",
+    "filename": "直播.js",
+    "revision": "c80eaac417113f59"
+  },
+  {
+    "key": "push",
+    "type": 4,
+    "name": "推送",
+    "filename": "推送.js",
+    "revision": "afe0226faa93bc0a"
+  },
+  {
+    "key": "mycloud",
+    "type": 3,
+    "name": "我的",
+    "filename": "我的.js",
+    "revision": "5e0d9ec910ed6dcb"
+  }
+]
