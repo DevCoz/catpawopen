@@ -1,0 +1,2 @@
+sources/*.js text eol=lf
+dist/** -text
